@@ -1,0 +1,4 @@
+#pragma once
+
+#define ENABLE_RGB_MATRIX_SOLID_COLOR
+#define SPLIT_LAYER_STATE_ENABLE
